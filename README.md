@@ -154,4 +154,4 @@ BTCUSDT usa unos 3,2 millones de filas al mes en Turso, dentro de su plan gratis
 
 ## Licencia
 
-MIT. Lo que muestra son datos de mercado, no consejos de inversión.
+MIT
