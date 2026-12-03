@@ -1,0 +1,36 @@
+# Dependencias y compilados
+node_modules/
+dist/
+.next/
+.open-next/
+.wrangler/
+out/
+*.tsbuildinfo
+next-env.d.ts
+cloudflare-env.d.ts
+
+# Secretos (nunca al repositorio)
+.env
+.env.*
+!.env.example
+!.env.*.example
+.dev.vars
+!.dev.vars.example
+
+# Bases locales y réplicas
+data/
+*.db
+*.db-shm
+*.db-wal
+*.db-info
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+npm-debug.log*
+
+
+# Vercel (relevo)
+.vercel/

@@ -1,0 +1,5 @@
+# Para `npm run preview` (Worker local).  Copia a .dev.vars.
+NEXTJS_ENV=development
+API_URL=http://localhost:8080
+# El MISMO JWT_SECRET que la API (apps/api/.env).
+JWT_SECRET=pega-aqui-el-mismo-secreto-de-la-api

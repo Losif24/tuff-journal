@@ -1,0 +1,28 @@
+{
+  "name": "tuff-journal",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Tuff Journal: graba el libro de órdenes de Binance, lo guarda en Turso y lo muestra como journal privado.",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "setup": "npm install && node scripts/setup.mjs",
+    "secretos": "node scripts/secretos.mjs",
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "npm run dev -w @tuff-journal/api",
+    "dev:web": "npm run dev -w @tuff-journal/web",
+    "build": "npm run build -w @tuff-journal/api && npm run build -w @tuff-journal/web",
+    "typecheck": "npm run typecheck -w @tuff-journal/api && npm run typecheck -w @tuff-journal/web",
+    "start:api": "npm run start -w @tuff-journal/api",
+    "preview:web": "npm run preview -w @tuff-journal/web",
+    "deploy:web": "npm run deploy -w @tuff-journal/web",
+    "deploy:relevo": "npx --yes vercel@latest --cwd apps/relevo deploy --prod --yes",
+    "deploy": "npm run deploy:web"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

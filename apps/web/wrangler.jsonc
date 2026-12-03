@@ -1,0 +1,20 @@
+{
+  // Cloudflare Workers (OpenNext).  JWT_SECRET va como secreto:
+  //   npx wrangler secret put JWT_SECRET
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tuff-journal-web",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    // La dirección pública de tu API (la de Render, README paso 9).
+    "API_URL": "https://TU-API.onrender.com"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

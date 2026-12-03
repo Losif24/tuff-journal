@@ -1,0 +1,6 @@
+{
+  "name": "@tuff-journal/relevo",
+  "private": true,
+  "type": "module",
+  "description": "Relevo en Vercel (Frankfurt): pide la foto del libro a Binance cuando veta la IP de la API."
+}

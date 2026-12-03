@@ -1,0 +1,4 @@
+{
+  "regions": ["fra1"],
+  "functions": { "api/libro.js": { "maxDuration": 15 }, "api/fapi.js": { "maxDuration": 15 } }
+}

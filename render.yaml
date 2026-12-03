@@ -1,0 +1,30 @@
+# Render (plan gratis): la API en Docker, región Frankfurt (Binance bloquea EE. UU.).
+# Render lee este archivo desde tu repo de GitHub: New → Blueprint.
+# Los secretos (sync: false) los pide el panel al crear el servicio.
+services:
+  - type: web
+    name: tuff-journal-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: ./apps/api
+    healthCheckPath: /v1/health
+    autoDeploy: true
+    envVars:
+      - key: JOURNAL_TZ
+        value: UTC
+      - key: ARCHIVE_DAYS
+        value: "90"
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: ADMIN_USER
+        sync: false
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: READ_API_TOKEN
+        sync: false
